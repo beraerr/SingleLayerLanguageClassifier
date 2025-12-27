@@ -10,7 +10,7 @@ public class SingleLayerNetwork {
 
 
     public SingleLayerNetwork(int inputSize, int outputSize, double learningRate) {
-        biases = new double[outputSize]; //character amount eg.26
+        biases = new double[outputSize]; // for each class
         this.learningRate = learningRate;
         weights = new double[outputSize][inputSize]; //outputSize is for expected class number
 
@@ -174,3 +174,6 @@ public class SingleLayerNetwork {
         return freq;
     }
 }
+
+
+//cross validation for a model.
